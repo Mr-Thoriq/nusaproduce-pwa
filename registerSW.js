@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/nusaproduce-pwa/sw.js', { scope: '/nusaproduce-pwa/' })})}
